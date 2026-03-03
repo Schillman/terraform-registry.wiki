@@ -45,6 +45,3 @@ No outputs.
 
 # Changelog
 
-## `v1.0.0` (2026-02-28)
-
-- :twisted_rightwards_arrows:**[PR #11](https://github.com/Schillman/terraform-registry/pull/11)** - feat: add consumer source URL and module description to docker container README

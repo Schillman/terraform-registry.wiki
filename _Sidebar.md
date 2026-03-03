@@ -17,6 +17,13 @@
       </ul>
     </details>
   </li>
+  <li>
+    <details>
+      <summary><a href="/Schillman/terraform-registry/wiki/modules∕docker∕container∕tests∕example"><b>modules/docker/container/tests/example</b></a></summary>
+      <ul>
+        <li><a href="/Schillman/terraform-registry/wiki/modules∕docker∕container∕tests∕example#usage">Usage</a></li>
+        <li><a href="/Schillman/terraform-registry/wiki/modules∕docker∕container∕tests∕example#attributes">Attributes</a></li>
+        <li><a href="/Schillman/terraform-registry/wiki/modules∕docker∕container∕tests∕example#changelog">Changelog</a></li>
       </ul>
     </details>
   </li>

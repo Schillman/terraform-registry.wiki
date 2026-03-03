@@ -8,6 +8,7 @@ providing an overview of their functionality and the latest versions.
 | Module Name | Latest Version |
 | -- | -- |
 | [modules/docker/container](/Schillman/terraform-registry/wiki/modules∕docker∕container) | v1.0.0 |
+| [modules/docker/container/tests/example](/Schillman/terraform-registry/wiki/modules∕docker∕container∕tests∕example) | v1.0.0 |
 
 ## How to Use
 
